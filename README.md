@@ -5,4 +5,6 @@
 - translator app
 - standard typing app
 - arduino nano project
-- some sort of heatmap snake platformer game 
+- some sort of heatmap snake platformer game
+
+- https://tenor.com/en-GB/view/spider-the-second-orange-orange-stickman-ava-avm-gif-2564104023870279223
