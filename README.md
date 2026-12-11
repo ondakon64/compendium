@@ -3,3 +3,5 @@
 - dev website
 - minesweeper
 - translator app
+- standard typing app
+- arduino nano project
