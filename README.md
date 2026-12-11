@@ -5,3 +5,4 @@
 - translator app
 - standard typing app
 - arduino nano project
+- some sort of heatmap snake platformer game 
